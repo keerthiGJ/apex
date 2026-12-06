@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-04",
+  "entry_time": "14:47:08",
+  "strategy": "SELL: Bull Put Credit Spread",
+  "spot_entry": 25709.7,
+  "status": "CLOSED",
+  "legs": [
+    {
+      "sec_id": "42744",
+      "symbol": "NIFTY 25550 PE",
+      "side": "BUY",
+      "qty": 195,
+      "entry_price": 58.05,
+      "last_ltp": 52.05,
+      "exit_price": 52.05
+    },
+    {
+      "sec_id": "42749",
+      "symbol": "NIFTY 25650 PE",
+      "side": "SELL",
+      "qty": 195,
+      "entry_price": 86.8,
+      "last_ltp": 80.25,
+      "exit_price": 80.25
+    }
+  ],
+  "exit_time": "15:15:08",
+  "exit_reason": "3:15 PM EOD AUTO-EXIT",
+  "net_pnl": -177.75
+}

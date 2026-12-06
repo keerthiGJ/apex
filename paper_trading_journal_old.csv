@@ -1,0 +1,2 @@
+Date,Entry_Time,Exit_Time,Strategy,Legs_Summary,Exit_Reason,Gross_PnL_INR,Net_PnL_INR
+2026-12-04,14:47:08,15:15:08,SELL: Bull Put Credit Spread,BUY NIFTY 25550 PE (58.05 -> 52.05) | SELL NIFTY 25650 PE (86.80 -> 80.25),3:15 PM EOD AUTO-EXIT,107.25,-177.75

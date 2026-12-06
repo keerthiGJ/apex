@@ -1,0 +1,56 @@
+
+================================================================
+   APEX OPTIONS DESK — DHAN LIVE EXECUTION ENGINE
+   Mode: PAPER / DRY-RUN | 2026-12-04 09:20 IST
+================================================================
+Live NIFTY Spot : 25,591.15 | ATM: 25600 | Expiry: 2026-12-08
+ADX: 66.5 | RSI: 56.7 | IVP: 86.9% | ML Score: 0.51 | Lot Size: 65
+----------------------------------------------------------------
+SIGNAL: OPTION SELLING — Bull Put Credit Spread
+[DRY-RUN] BUY 195 Qty (3 Lots) | NIFTY 25450 PE (SecID: 42734)
+[DRY-RUN] SELL 195 Qty (3 Lots) | NIFTY 25550 PE (SecID: 42744)
+================================================================
+Traceback (most recent call last):
+  File "C:\Users\DELL\apex-options-desk\dhan_position_manager.py", line 82, in <module>
+    close_all_intraday_positions(sl_inr=-5000.0, target_inr=6000.0)
+  File "C:\Users\DELL\apex-options-desk\dhan_position_manager.py", line 21, in close_all_intraday_positions
+    print(f"[MONITOR STARTED] SL: \u20b9{sl_inr:,.0f} | Target: +\u20b9{target_inr:,.0f} | EOD Exit: 15:15 IST")
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u20b9' in position 22: character maps to <undefined>
+
+================================================================
+   APEX OPTIONS DESK — DHAN LIVE EXECUTION ENGINE
+   Mode: PAPER / DRY-RUN | 2026-12-04 09:21 IST
+================================================================
+Live NIFTY Spot : 25,594.65 | ATM: 25600 | Expiry: 2026-12-08
+ADX: 66.5 | RSI: 56.7 | IVP: 86.9% | ML Score: 0.51 | Lot Size: 65
+----------------------------------------------------------------
+SIGNAL: OPTION SELLING — Bull Put Credit Spread
+[DRY-RUN] BUY 195 Qty (3 Lots) | NIFTY 25450 PE (SecID: 42734)
+[DRY-RUN] SELL 195 Qty (3 Lots) | NIFTY 25550 PE (SecID: 42744)
+================================================================
+Traceback (most recent call last):
+  File "C:\Users\DELL\apex-options-desk\dhan_position_manager.py", line 82, in <module>
+    close_all_intraday_positions(sl_inr=-5000.0, target_inr=6000.0)
+  File "C:\Users\DELL\apex-options-desk\dhan_position_manager.py", line 21, in close_all_intraday_positions
+    print(f"[MONITOR STARTED] SL: \u20b9{sl_inr:,.0f} | Target: +\u20b9{target_inr:,.0f} | EOD Exit: 15:15 IST")
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u20b9' in position 22: character maps to <undefined>
+
+================================================================
+   APEX OPTIONS DESK â€” DHAN EXECUTION ENGINE
+   Mode: FULL PAPER TRADING | 2026-12-05 13:25 IST
+================================================================
+[SKIP] Weekend (Saturday/Sunday) â€” Market Closed. Exiting cleanly.
+[PAPER MONITOR] Today's paper trade is already closed or no trade taken. Exiting.
+
+================================================================
+   APEX OPTIONS DESK â€” DHAN EXECUTION ENGINE
+   Mode: FULL PAPER TRADING | 2026-12-06 12:02 IST
+================================================================
+[SKIP] Weekend (Saturday/Sunday) â€” Market Closed. Exiting cleanly.
+[PAPER MONITOR] Today's paper trade is already closed or no trade taken. Exiting.
