@@ -62,9 +62,9 @@ Code snippet
 DHAN_CLIENT_ID=your_client_id
 DHAN_ACCESS_TOKEN=your_daily_access_token
 LIVE_TRADING=False
-PAPER_SLIPPAGE_PTS=0.5
-AUTO_START_MONITOR=True
-LOG_RAW_DHAN_ORDERS=True
+#PAPER_SLIPPAGE_PTS=0.5
+#AUTO_START_MONITOR=True
+#LOG_RAW_DHAN_ORDERS=True
 Note: Keep LIVE_TRADING=False without inline comments during paper trading. Refresh DHAN_ACCESS_TOKEN daily before 09:15 IST.
 
 Usage
